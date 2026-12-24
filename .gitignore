@@ -1,6 +1,5 @@
 .env
 secrets.conf
-
 *.swp
 *.tmp
 telegram.conf
