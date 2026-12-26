@@ -1,19 +1,4 @@
-/* Toolhead-Hintergrund in der Mainsail-Seitenleiste */
-.v-navigation-drawer {
-    background-image: url("sidebar-background.png") !important;
-    background-repeat: no-repeat !important;
-    background-position: center bottom !important;
-    background-size: auto 65% !important;
-    background-color: #080808 !important;
-}/* Mainsail Sidebar – Toolhead passend skalieren */
+/* TEST: Mainsail Sidebar Hintergrund ausblenden */
 .v-navigation-drawer__image {
-    background-size: 100% auto !important;
-    background-position: center bottom !important;
-    background-repeat: no-repeat !important;
-    opacity: 1 !important;
-}
-
-/* Hintergrund der Sidebar */
-.v-navigation-drawer {
-    background-color: #000000 !important;
+    display: none !important;
 }
