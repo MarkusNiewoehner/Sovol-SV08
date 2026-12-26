@@ -1,0 +1,8 @@
+/* Toolhead-Hintergrund in der Mainsail-Seitenleiste */
+.v-navigation-drawer {
+    background-image: url("sidebar-background.png") !important;
+    background-repeat: no-repeat !important;
+    background-position: center bottom !important;
+    background-size: auto 65% !important;
+    background-color: #080808 !important;
+}
