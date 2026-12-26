@@ -5,4 +5,15 @@
     background-position: center bottom !important;
     background-size: auto 65% !important;
     background-color: #080808 !important;
+}/* Mainsail Sidebar – Toolhead passend skalieren */
+.v-navigation-drawer__image {
+    background-size: 100% auto !important;
+    background-position: center bottom !important;
+    background-repeat: no-repeat !important;
+    opacity: 1 !important;
+}
+
+/* Hintergrund der Sidebar */
+.v-navigation-drawer {
+    background-color: #000000 !important;
 }
