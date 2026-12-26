@@ -1,13 +1,12 @@
-/* Mainsail Sidebar – Toolhead Hintergrund */
+/* Sidebar Hintergrund */
 .v-navigation-drawer__image {
     display: block !important;
-    background-size: contain !important;
+    background-size: auto 35% !important;
     background-position: center bottom !important;
     background-repeat: no-repeat !important;
     opacity: 1 !important;
 }
 
-/* Schwarzer Sidebar-Hintergrund */
 .v-navigation-drawer {
     background-color: #000000 !important;
 }
